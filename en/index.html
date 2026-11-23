@@ -26,6 +26,7 @@
         <a href="index.html"    class="text-amber-200 border-b border-amber-400 pb-0.5">Home</a>
         <a href="about.html"   class="hover:text-amber-300 transition">About Us</a>
         <a href="products.html" class="hover:text-amber-300 transition">Our Harvests</a>
+        <a href="articles.html" class="hover:text-amber-300 transition">Honey Guide</a>
         <a href="cart.html"
            class="relative flex items-center gap-2 bg-amber-600 hover:bg-amber-500 transition px-4 py-2 rounded-full">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" fill="none"
@@ -61,6 +62,7 @@
       <a href="index.html"    class="block hover:text-amber-300 transition">Home</a>
       <a href="about.html"   class="block hover:text-amber-300 transition">About Us</a>
       <a href="products.html" class="block hover:text-amber-300 transition">Our Harvests</a>
+      <a href="articles.html" class="block hover:text-amber-300 transition">Honey Guide</a>
       <a href="cart.html"    class="block hover:text-amber-300 transition">Cart &amp; Order</a>
       <a href="../index.html" class="block hover:text-amber-300 transition arabic">🌐 عربي</a>
     </div>
@@ -246,6 +248,7 @@
             <a href="index.html"    class="block hover:text-amber-400 transition">Home</a>
             <a href="about.html"   class="block hover:text-amber-400 transition">About Us</a>
             <a href="products.html" class="block hover:text-amber-400 transition">Our Harvests</a>
+            <a href="articles.html" class="block hover:text-amber-400 transition">Honey Guide</a>
             <a href="cart.html"    class="block hover:text-amber-400 transition">Cart &amp; Order</a>
           </div>
         </div>
@@ -289,7 +292,7 @@
 
     PRODUCTS.filter(function (p) { return !p.hidden; }).forEach(function (p) {
       homeSizeState[p.id] = 0;
-      var avail = getAvailability(p.stockPercent);
+      var avail = getAvailability(p.stockPercent, p.comingSoon);
       var pct   = avail.percent.toFixed(0);
       var cryst = getCrystallizationStyle(p.crystallization);
 
@@ -339,12 +342,12 @@
               }).join('')}
             </div>
 
-            <button onclick="addToCart(${p.id}, 1, homeSizeState[${p.id}] || 0)" ${p.stockPercent <= 0 ? "disabled" : ""}
+            <button onclick="addToCart(${p.id}, 1, homeSizeState[${p.id}] || 0)" ${p.comingSoon || p.stockPercent <= 0 ? "disabled" : ""}
                     class="w-full text-xs font-semibold py-2 rounded-full transition
-                           ${p.stockPercent <= 0
+                           ${p.comingSoon || p.stockPercent <= 0
                              ? "bg-stone-200 text-stone-400 cursor-not-allowed"
                              : "bg-amber-600 hover:bg-amber-500 active:scale-95 text-white"}">
-              ${p.stockPercent <= 0 ? "Sold Out" : "+ Add to Cart"}
+              ${p.comingSoon ? "Coming Soon" : p.stockPercent <= 0 ? "Sold Out" : "+ Add to Cart"}
             </button>
           </div>
         </div>

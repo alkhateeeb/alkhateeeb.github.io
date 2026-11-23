@@ -24,6 +24,7 @@
         <a href="about.html"   class="hover:text-amber-300 transition">About Us</a>
         <a href="products.html"
            class="text-amber-200 border-b border-amber-400 pb-0.5">Our Harvests</a>
+        <a href="articles.html" class="hover:text-amber-300 transition">Honey Guide</a>
         <a href="cart.html"
            class="relative flex items-center gap-2 bg-amber-600 hover:bg-amber-500
                   transition px-4 py-2 rounded-full">
@@ -56,6 +57,7 @@
       <a href="index.html"    class="block hover:text-amber-300 transition">Home</a>
       <a href="about.html"   class="block hover:text-amber-300 transition">About Us</a>
       <a href="products.html" class="block hover:text-amber-300 transition">Our Harvests</a>
+      <a href="articles.html" class="block hover:text-amber-300 transition">Honey Guide</a>
       <a href="cart.html"    class="block hover:text-amber-300 transition">Cart &amp; Order</a>
       <a href="../products.html" class="block hover:text-amber-300 transition arabic">🌐 عربي</a>
     </div>
@@ -145,6 +147,7 @@
             <a href="index.html"    class="block hover:text-amber-400 transition">Home</a>
             <a href="about.html"   class="block hover:text-amber-400 transition">About Us</a>
             <a href="products.html" class="block hover:text-amber-400 transition">Our Harvests</a>
+            <a href="articles.html" class="block hover:text-amber-400 transition">Honey Guide</a>
             <a href="cart.html"    class="block hover:text-amber-400 transition">Cart &amp; Order</a>
           </div>
         </div>
@@ -225,7 +228,7 @@
     PRODUCTS.filter(function (p) { return !p.hidden; }).forEach(function (p) {
       qtyState[p.id]  = 1;
       sizeState[p.id] = 0;
-      var avail = getAvailability(p.stockPercent);
+      var avail = getAvailability(p.stockPercent, p.comingSoon);
       var pct   = avail.percent.toFixed(0);
       var cryst = getCrystallizationStyle(p.crystallization);
 
@@ -326,24 +329,24 @@
             <!-- Qty + Add to Cart -->
             <div class="flex items-center gap-3">
               <div class="flex items-center border border-stone-200 rounded-full overflow-hidden shrink-0
-                          ${p.stockPercent <= 0 ? "opacity-40 pointer-events-none" : ""}">
-                <button onclick="adjustQty(${p.id}, -1)" ${p.stockPercent <= 0 ? "disabled" : ""}
+                          ${p.comingSoon || p.stockPercent <= 0 ? "opacity-40 pointer-events-none" : ""}">
+                <button onclick="adjustQty(${p.id}, -1)" ${p.comingSoon || p.stockPercent <= 0 ? "disabled" : ""}
                         class="w-8 h-8 flex items-center justify-center text-stone-600
                                hover:bg-stone-100 transition text-lg font-bold leading-none">−</button>
-                <input id="qty-${p.id}" type="number" value="1" min="1" max="99" ${p.stockPercent <= 0 ? "disabled" : ""}
+                <input id="qty-${p.id}" type="number" value="1" min="1" max="99" ${p.comingSoon || p.stockPercent <= 0 ? "disabled" : ""}
                        oninput="onQtyInput(${p.id}, this.value)"
                        class="qty-input w-10 h-8 text-center text-sm font-semibold
                               border-x border-stone-200 bg-white focus:outline-none"/>
-                <button onclick="adjustQty(${p.id}, 1)" ${p.stockPercent <= 0 ? "disabled" : ""}
+                <button onclick="adjustQty(${p.id}, 1)" ${p.comingSoon || p.stockPercent <= 0 ? "disabled" : ""}
                         class="w-8 h-8 flex items-center justify-center text-stone-600
                                hover:bg-stone-100 transition text-lg font-bold leading-none">+</button>
               </div>
-              <button onclick="addWithQty(${p.id})" ${p.stockPercent <= 0 ? "disabled" : ""}
+              <button onclick="addWithQty(${p.id})" ${p.comingSoon || p.stockPercent <= 0 ? "disabled" : ""}
                       class="flex-1 font-semibold py-2.5 rounded-full transition text-sm
-                             ${p.stockPercent <= 0
+                             ${p.comingSoon || p.stockPercent <= 0
                                ? "bg-stone-200 text-stone-400 cursor-not-allowed"
                                : "bg-amber-600 hover:bg-amber-500 active:scale-95 text-white"}">
-                ${p.stockPercent <= 0 ? "Sold Out" : "Add to Cart"}
+                ${p.comingSoon ? "Coming Soon" : p.stockPercent <= 0 ? "Sold Out" : "Add to Cart"}
               </button>
             </div>
 

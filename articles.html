@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ثقافة العسل — منحل الخطيب</title>
+  <meta name="description" content="مقالات توعوية من منحل الخطيب عن العسل الطبيعي: كيف يتبلور العسل ولماذا، وكيف تحفظه وتتعامل معه." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-amber-50 text-stone-900">
+
+  <!-- ════════════════════════════ التنقل ════════════════════════════ -->
+  <nav class="bg-amber-900 text-white sticky top-0 z-50 shadow-lg">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center hover:opacity-90 transition">
+        <img src="assets/images/logo-white.jpeg" alt="منحل الخطيب"
+             class="h-11 w-auto object-contain rounded" />
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium flex-row-reverse">
+        <a href="en/articles.html"
+           class="text-amber-200 border border-amber-600/60 hover:border-amber-300
+                  px-3 py-1.5 rounded-full text-xs transition">English</a>
+        <a href="cart.html"
+           class="relative flex items-center gap-2 bg-amber-600 hover:bg-amber-500
+                  transition px-4 py-2 rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" fill="none"
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707
+                 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+          </svg>
+          السلة
+          <span id="cart-badge"
+                class="hidden absolute -top-1.5 -left-1.5 bg-white text-amber-800 text-xs
+                       font-bold rounded-full w-5 h-5 flex items-center justify-center">0</span>
+        </a>
+        <a href="articles.html" class="text-amber-200 border-b border-amber-400 pb-0.5">ثقافة العسل</a>
+        <a href="products.html" class="hover:text-amber-300 transition">محاصيلنا</a>
+        <a href="about.html"   class="hover:text-amber-300 transition">من نحن</a>
+        <a href="index.html"   class="hover:text-amber-300 transition">الرئيسية</a>
+      </div>
+      <button onclick="document.getElementById('mob-nav').classList.toggle('hidden')"
+              class="md:hidden p-1 text-white" aria-label="فتح القائمة">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+             viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mob-nav"
+         class="hidden md:hidden px-5 pb-4 pt-3 space-y-3 text-sm border-t border-amber-700">
+      <a href="index.html"    class="block hover:text-amber-300 transition">الرئيسية</a>
+      <a href="about.html"   class="block hover:text-amber-300 transition">من نحن</a>
+      <a href="products.html" class="block hover:text-amber-300 transition">محاصيلنا</a>
+      <a href="articles.html" class="block hover:text-amber-300 transition">ثقافة العسل</a>
+      <a href="cart.html"    class="block hover:text-amber-300 transition">السلة والطلب</a>
+      <a href="en/articles.html" class="block hover:text-amber-300 transition">🌐 English</a>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════ هيرو الصفحة ════════════════════════ -->
+  <section class="relative bg-gradient-to-bl from-amber-900 via-amber-800 to-amber-700
+                  text-white py-24 px-5 overflow-hidden">
+    <div class="absolute inset-0 hex-bg opacity-100 pointer-events-none"></div>
+    <div class="relative z-10 max-w-3xl mx-auto text-center">
+      <p class="text-amber-300 text-xs font-semibold uppercase tracking-widest mb-4">
+        مقالات توعوية
+      </p>
+      <h1 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
+        ثقافة العسل
+      </h1>
+      <p class="text-amber-200 text-sm max-w-xl mx-auto leading-relaxed">
+        كل ما تحتاج معرفته عن العسل الطبيعي — من خلية النحل إلى مائدتك.
+        معلومات بسيطة وموثوقة تساعدك على فهم عسلك واختياره وحفظه.
+      </p>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ فهرس المواضيع ══════════════════════ -->
+  <section class="py-16 px-5">
+    <div class="max-w-5xl mx-auto">
+
+      <div class="text-center mb-10">
+        <p class="text-amber-600 text-xs font-semibold uppercase tracking-widest mb-2">
+          المواضيع
+        </p>
+        <h2 class="text-2xl font-bold">اختر موضوعاً للقراءة</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-5">
+
+        <a href="#crystallization"
+           class="group bg-white border border-amber-100 rounded-2xl p-6 shadow-sm
+                  hover:shadow-md hover:border-amber-300 transition block">
+          <div class="text-3xl mb-3 select-none">❄️</div>
+          <div class="font-bold mb-2 text-stone-900 group-hover:text-amber-800 transition">
+            تبلور العسل: لماذا يحدث وكيف؟
+          </div>
+          <p class="text-stone-500 text-xs leading-relaxed mb-4">
+            هل العسل المتبلور مغشوش؟ تعرّف على السبب العلمي للتبلور، والعوامل
+            التي تسرّعه، وكيف تعيد عسلك سائلاً دون أن تفسده.
+          </p>
+          <span class="text-xs font-semibold text-amber-700">اقرأ المقال ←</span>
+        </a>
+
+        <a href="#creamed-honey"
+           class="group bg-white border border-amber-100 rounded-2xl p-6 shadow-sm
+                  hover:shadow-md hover:border-amber-300 transition block">
+          <div class="text-3xl mb-3 select-none">🧈</div>
+          <div class="font-bold mb-2 text-stone-900 group-hover:text-amber-800 transition">
+            العسل الكريمي: عسل طبيعي بقوام الزبدة
+          </div>
+          <p class="text-stone-500 text-xs leading-relaxed mb-4">
+            هل يحتوي العسل الكريمي على قشطة أو زبدة؟ تعرّف كيف يُصنع، وما الفرق بينه وبين
+            العسل السائل، وأفضل طرق تناوله وحفظه.
+          </p>
+          <span class="text-xs font-semibold text-amber-700">اقرأ المقال ←</span>
+        </a>
+
+        <div class="bg-amber-50 border border-dashed border-amber-200 rounded-2xl p-6
+                    flex flex-col items-center justify-center text-center">
+          <div class="text-3xl mb-3 select-none opacity-60">🐝</div>
+          <div class="font-semibold text-sm text-stone-500 mb-1">مواضيع جديدة قريباً</div>
+          <p class="text-stone-400 text-xs leading-relaxed">
+            نضيف مقالات توعوية جديدة باستمرار — تابعنا.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider py-2">⬡ ⬡ ⬡</div>
+
+  <!-- ════════════════════════════ مقال: تبلور العسل ══════════════════ -->
+  <article id="crystallization" class="py-16 px-5 scroll-mt-20">
+    <div class="max-w-3xl mx-auto">
+
+      <!-- رأس المقال -->
+      <header class="mb-10">
+        <div class="flex flex-wrap items-center gap-2 mb-4">
+          <span class="bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1 rounded-full">
+            خصائص العسل
+          </span>
+          <span class="text-stone-400 text-xs">⏱ 5 دقائق قراءة</span>
+        </div>
+        <h2 class="text-3xl font-extrabold leading-snug mb-4 text-amber-900">
+          تبلور العسل: لماذا يحدث، وهل هو دليل على الغش؟
+        </h2>
+        <p class="text-stone-600 leading-loose">
+          تفتح مرطبان العسل بعد أسابيع من شرائه فتجده قد تحوّل من سائل ذهبي شفاف إلى
+          كتلة بيضاء أو حبيبية. أول ما يخطر في بال الكثيرين: <strong>"هذا العسل مغشوش بالسكر"</strong>.
+          والحقيقة أن العكس هو الأقرب للصواب — فالتبلور ظاهرة طبيعية تماماً تحدث لمعظم أنواع
+          العسل الحقيقي، ولا تُنقص من قيمته الغذائية أو طعمه شيئاً.
+        </p>
+      </header>
+
+      <!-- ما هو التبلور -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">ما هو تبلور العسل؟</h3>
+        <p class="text-stone-600 leading-loose mb-4">
+          العسل هو <strong>مادة غذائية طبيعية لزجة وحلوة المذاق</strong>، يصنعها النحل من رحيق
+          الأزهار أو من إفرازات النباتات السكرية. هذه السكريات هي بشكل أساسي
+          <strong>الغلوكوز والفركتوز</strong>.
+        </p>
+        <p class="text-stone-600 leading-loose mb-6">
+          السكّران الرئيسيان في العسل هما <strong>الفركتوز</strong> (سكر الفواكه) و<strong>الجلوكوز</strong>.
+          الفركتوز سريع الذوبان ويبقى سائلاً، أما الجلوكوز فأقل ذوباناً في الماء، لذلك ينفصل مع الوقت
+          عن المحلول على شكل بلورات دقيقة. تتجمع هذه البلورات وتنتشر في المرطبان كله، فيتحول العسل
+          تدريجياً إلى قوام جامد أو حبيبي.
+        </p>
+
+        <!-- مراحل التبلور -->
+        <div class="grid sm:grid-cols-3 gap-3 text-center">
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="w-10 h-10 mx-auto mb-3 rounded-full bg-amber-400/80"></div>
+            <div class="text-xs font-semibold text-amber-700 mb-1">المرحلة 1</div>
+            <div class="font-semibold text-sm mb-1">عسل سائل</div>
+            <div class="text-stone-500 text-xs leading-relaxed">الجلوكوز والفركتوز ذائبان معاً في محلول مشبع</div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="w-10 h-10 mx-auto mb-3 rounded-full bg-amber-300/80
+                        bg-[radial-gradient(circle,_#fff_1.5px,_transparent_2px)] bg-[length:8px_8px]"></div>
+            <div class="text-xs font-semibold text-amber-700 mb-1">المرحلة 2</div>
+            <div class="font-semibold text-sm mb-1">بداية التبلور</div>
+            <div class="text-stone-500 text-xs leading-relaxed">يبدأ الجلوكوز بالانفصال حول "نوى" صغيرة كحبوب اللقاح</div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="w-10 h-10 mx-auto mb-3 rounded-full bg-amber-100 border border-amber-200
+                        bg-[radial-gradient(circle,_#d97706_1px,_transparent_1.5px)] bg-[length:5px_5px]"></div>
+            <div class="text-xs font-semibold text-amber-700 mb-1">المرحلة 3</div>
+            <div class="font-semibold text-sm mb-1">عسل متبلور</div>
+            <div class="text-stone-500 text-xs leading-relaxed">تنتشر البلورات في كامل العسل فيصبح فاتح اللون متماسكاً</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- العوامل المؤثرة -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">ما الذي يحدد سرعة التبلور؟</h3>
+        <p class="text-stone-600 leading-loose mb-6">
+          بعض أنواع العسل يتبلور خلال أيام، وبعضها يبقى سائلاً لأشهر أو حتى سنوات. السبب يعود إلى
+          عدة عوامل:
+        </p>
+
+        <div class="space-y-3">
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">🌸</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">مصدر الرحيق (نسبة الجلوكوز إلى الفركتوز)</div>
+              <div class="text-stone-500 text-sm leading-relaxed">
+                هذا هو العامل الأهم. كل نبتة تعطي رحيقاً بتركيبة سكرية مختلفة؛ فكلما ارتفعت نسبة
+                الجلوكوز تبلور العسل أسرع، وكلما ارتفعت نسبة الفركتوز بقي سائلاً مدة أطول.
+              </div>
+            </div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">🌡️</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">درجة حرارة التخزين</div>
+              <div class="text-stone-500 text-sm leading-relaxed">
+                يتبلور العسل أسرع ما يكون بين <strong>10 و15 درجة مئوية</strong>، ويتباطأ التبلور
+                في الحرارة الأعلى من ذلك (انظر المقياس أدناه).
+              </div>
+            </div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">🔬</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">حبوب اللقاح وجزيئات الشمع</div>
+              <div class="text-stone-500 text-sm leading-relaxed">
+                تعمل هذه الجزيئات الدقيقة كـ"بذور" تبدأ حولها البلورات بالتكوّن. لهذا يتبلور
+                <strong>العسل الخام غير المصفّى صناعياً</strong> أسرع من العسل التجاري المسخَّن والمفلتر
+                بشدة — وهي علامة جيدة لا سيئة.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- مقياس الحرارة -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">الحرارة وسرعة التبلور</h3>
+        <div class="bg-white border border-amber-100 rounded-2xl p-5">
+          <div class="grid grid-cols-5 gap-1 text-center">
+            <div>
+              <div class="h-3 rounded-full bg-sky-300 mb-2"></div>
+              <div class="text-xs font-bold text-stone-800">تحت الصفر</div>
+              <div class="text-[11px] text-stone-500 leading-snug mt-1">التجميد يوقف التبلور تقريباً</div>
+            </div>
+            <div>
+              <div class="h-3 rounded-full bg-sky-200 mb-2"></div>
+              <div class="text-xs font-bold text-stone-800">0–10°</div>
+              <div class="text-[11px] text-stone-500 leading-snug mt-1">تبلور بطيء</div>
+            </div>
+            <div>
+              <div class="h-3 rounded-full bg-amber-600 mb-2"></div>
+              <div class="text-xs font-bold text-amber-800">10–15°</div>
+              <div class="text-[11px] text-amber-800 font-semibold leading-snug mt-1">أسرع تبلور</div>
+            </div>
+            <div>
+              <div class="h-3 rounded-full bg-amber-300 mb-2"></div>
+              <div class="text-xs font-bold text-stone-800">15–25°</div>
+              <div class="text-[11px] text-stone-500 leading-snug mt-1">تبلور معتدل</div>
+            </div>
+            <div>
+              <div class="h-3 rounded-full bg-amber-100 mb-2"></div>
+              <div class="text-xs font-bold text-stone-800">25–40°</div>
+              <div class="text-[11px] text-stone-500 leading-snug mt-1">تبلور بطيء جداً</div>
+            </div>
+          </div>
+          <p class="text-xs text-stone-500 leading-relaxed mt-5 pt-4 border-t border-stone-100">
+            ⚠️ تسخين العسل فوق <strong>40 درجة</strong> يمنع تبلوره، لكنه في المقابل يُتلف إنزيماته
+            ويرفع مؤشر HMF الذي يكشف العسل المسخَّن أو القديم.
+          </p>
+        </div>
+      </section>
+
+      <!-- أنواع عسلنا -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">كيف تتبلور أنواع عسلنا؟</h3>
+        <p class="text-stone-600 leading-loose mb-6">
+          لأن عسلنا أحادي المصدر، فلكل صنف سلوك مختلف في التبلور يعكس النبتة التي جاء منها:
+        </p>
+        <div class="grid sm:grid-cols-3 gap-3">
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="text-xs font-semibold text-amber-700 mb-2">❄️ يتبلور سريعاً</div>
+            <ul class="text-sm text-stone-600 space-y-1">
+              <li>عسل أزهار الربيع</li>
+            </ul>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="text-xs font-semibold text-amber-700 mb-2">🌤️ بمعدل متوسط</div>
+            <ul class="text-sm text-stone-600 space-y-1">
+              <li>عسل المرار</li>
+              <li>عسل الأرث <span class="text-stone-400 text-xs">(بطيء إلى متوسط)</span></li>
+            </ul>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="text-xs font-semibold text-amber-700 mb-2">☀️ يتبلور ببطء</div>
+            <ul class="text-sm text-stone-600 space-y-1">
+              <li>عسل ازهار الكينا</li>
+              <li>عسل الكينا والسدر</li>
+              <li>عسل المرار والقرطم (الجعيد)</li>
+            </ul>
+          </div>
+        </div>
+        <p class="text-stone-500 text-sm leading-relaxed mt-4">
+          أما <a href="products.html" class="text-amber-700 font-semibold hover:text-amber-900">العسل الكريمي</a>
+          فهو عسل تبلور طبيعياً ثم خُفق ليصبح ناعماً سهل الدهن — أي أن التبلور فيه ميزة مقصودة.
+        </p>
+      </section>
+
+      <!-- خرافات وحقائق -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">خرافات شائعة… والحقيقة</h3>
+        <div class="space-y-3">
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ خرافة:</span>
+              <span class="text-stone-700">العسل المتبلور مغشوش بالسكر.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ الحقيقة:</span>
+              <span class="text-stone-600">التبلور خاصية طبيعية للعسل الحقيقي. لا التبلور يثبت الغش ولا
+              عدمه ينفيه — الحَكَم الوحيد هو
+              <a href="about.html#lab-report" class="text-amber-700 font-semibold hover:text-amber-900">الفحص المخبري</a>.</span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ خرافة:</span>
+              <span class="text-stone-700">العسل الأصلي لا يتبلور أبداً.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ الحقيقة:</span>
+              <span class="text-stone-600">معظم أنواع العسل الطبيعي تتبلور عاجلاً أو آجلاً. بعضها — كالسدر
+              والكينا — بطيء التبلور بطبيعته، والعسل المسخَّن صناعياً يتأخر تبلوره أيضاً.</span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ خرافة:</span>
+              <span class="text-stone-700">التبلور يعني أن العسل فسد أو انتهت صلاحيته.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ الحقيقة:</span>
+              <span class="text-stone-600">العسل المتبلور يحتفظ بكامل قيمته الغذائية وطعمه، وكثيرون
+              يفضّلونه لأنه أسهل في الدهن ولا يسيل.</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- إعادة العسل لحالته السائلة -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">كيف تعيد العسل المتبلور إلى حالته السائلة؟</h3>
+        <p class="text-stone-600 leading-loose mb-6">
+          إذا كنت تفضّل العسل سائلاً، يمكنك إذابة البلورات بسهولة — بشرط ألّا تستعجل وألّا تفرط
+          في الحرارة:
+        </p>
+
+        <ol class="space-y-3 mb-6">
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">1</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              ضع المرطبان الزجاجي مغلقاً في وعاء فيه <strong>ماء دافئ لا تتجاوز حرارته 40 درجة</strong>
+              (دافئ عند لمسه باليد، وليس ساخناً).
+            </span>
+          </li>
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">2</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              حرّك العسل من حين لآخر بملعقة جافة، وجدّد الماء الدافئ كلما برد.
+            </span>
+          </li>
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">3</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              أذِب الكمية التي ستستهلكها قريباً فقط؛ فتكرار التسخين والتبريد يؤثر على جودة العسل.
+            </span>
+          </li>
+        </ol>
+
+        <div class="bg-red-50 border border-red-100 rounded-2xl p-5">
+          <div class="font-bold text-sm text-red-800 mb-2">🚫 تجنّب تماماً</div>
+          <ul class="text-sm text-stone-700 space-y-1.5 leading-relaxed">
+            <li>• تسخين العسل في <strong>الميكروويف</strong>.</li>
+            <li>• وضعه مباشرة على النار أو في ماء مغلي.</li>
+          </ul>
+          <p class="text-xs text-stone-500 leading-relaxed mt-3">
+            الحرارة العالية تُتلف الإنزيمات الطبيعية وترفع مؤشر HMF. لهذا السبب لا نسخّن عسلنا أبداً،
+            وقد جاءت نتيجة HMF لعسلنا في فحص الجمعية العلمية الملكية <strong>4.20 ملغم/كغم</strong> فقط
+            مقابل حد مسموح يبلغ 40.
+          </p>
+        </div>
+      </section>
+
+      <!-- نصائح الحفظ -->
+      <section>
+        <h3 class="text-xl font-bold mb-4 text-stone-900">نصائح لحفظ العسل</h3>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🫙 احفظه في <strong>مرطبان محكم الإغلاق</strong>، فالعسل يمتص الرطوبة من الهواء.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🏠 خزّنه في <strong>حرارة الغرفة</strong> بعيداً عن أشعة الشمس ومصادر الحرارة.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🥄 استخدم دائماً <strong>ملعقة جافة ونظيفة</strong>؛ فالماء قد يسبب تخمّر العسل.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            ❄️ <strong>لا حاجة للثلاجة</strong>؛ البرودة تزيد لزوجة العسل وتقرّبه من نطاق التبلور السريع.
+          </div>
+        </div>
+        <p class="text-stone-600 leading-loose mt-6">
+          <strong>الخلاصة:</strong> إن تبلور عسلك، فاطمئن — هذا عسل طبيعي يتصرف كما خلقه الله.
+          استمتع به متبلوراً على الخبز، أو أعده سائلاً بلطف بحمام ماء دافئ.
+        </p>
+      </section>
+
+    </div>
+  </article>
+
+  <div class="section-divider py-2">⬡ ⬡ ⬡</div>
+
+  <!-- ════════════════════════════ مقال: العسل الكريمي ════════════════ -->
+  <article id="creamed-honey" class="py-16 px-5 scroll-mt-20">
+    <div class="max-w-3xl mx-auto">
+
+      <!-- رأس المقال -->
+      <header class="mb-10">
+        <div class="flex flex-wrap items-center gap-2 mb-4">
+          <span class="bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1 rounded-full">
+            أنواع العسل
+          </span>
+          <span class="text-stone-400 text-xs">⏱ 4 دقائق قراءة</span>
+        </div>
+        <h2 class="text-3xl font-extrabold leading-snug mb-4 text-amber-900">
+          العسل الكريمي: عسل طبيعي بقوام الزبدة
+        </h2>
+        <p class="text-stone-600 leading-loose">
+          يسمع كثيرون اسم <strong>"العسل الكريمي"</strong> فيظنون أنه عسل مخلوط بالقشطة أو الزبدة أو
+          الحليب. والحقيقة أبسط من ذلك بكثير: العسل الكريمي هو <strong>عسل طبيعي 100% ولا شيء غيره</strong>
+          — نفس العسل الذي تعرفه، لكن بقوام ناعم كالزبدة يسهل دهنه على الخبز دون أن يسيل أو يقطر.
+        </p>
+      </header>
+
+      <!-- كيف يُصنع -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">كيف يُصنع العسل الكريمي؟</h3>
+        <p class="text-stone-600 leading-loose mb-6">
+          كما شرحنا في <a href="#crystallization" class="text-amber-700 font-semibold hover:text-amber-900">مقال تبلور العسل</a>،
+          يتبلور العسل الطبيعي مع الوقت فيصبح جامداً أو حبيبياً. العسل الكريمي يستفيد من هذه
+          الظاهرة الطبيعية بدل أن يحاربها:
+        </p>
+
+        <ol class="space-y-3">
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">1</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              <strong class="text-stone-800">عسل متبلور طبيعياً:</strong> نبدأ بعسل خام تبلور من تلقاء
+              نفسه، فأصبح قاسياً ببلورات كبيرة وخشنة.
+            </span>
+          </li>
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">2</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              <strong class="text-stone-800">الخفق:</strong> يُخفق العسل المتبلور في الخلاط، فتتكسر
+              البلورات الكبيرة إلى بلورات دقيقة جداً لا يشعر بها اللسان.
+            </span>
+          </li>
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">3</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              <strong class="text-stone-800">النتيجة:</strong> عسل بقوام كريمي ناعم ولون فاتح، يُدهن
+              بسهولة مثل الزبدة أو النوتيلا — <strong>دون أي تسخين أو إضافات</strong>.
+            </span>
+          </li>
+        </ol>
+
+        <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 mt-6 text-sm text-stone-700 leading-relaxed">
+          💡 <strong>لماذا يصبح لونه فاتحاً؟</strong> البلورات الدقيقة الكثيرة تعكس الضوء بدل أن تمرره،
+          فيبدو العسل أبيض أو عاجياً بعد أن كان ذهبياً شفافاً — تماماً كما يبدو الثلج أبيض مع أنه ماء.
+        </div>
+      </section>
+
+      <!-- مقارنة -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">العسل الكريمي مقابل العسل السائل</h3>
+        <div class="bg-white border border-amber-100 rounded-2xl overflow-hidden">
+          <table class="w-full text-sm">
+            <thead class="bg-amber-50 text-amber-900">
+              <tr>
+                <th class="text-start font-semibold px-4 py-3"></th>
+                <th class="text-start font-semibold px-4 py-3">🍯 العسل السائل</th>
+                <th class="text-start font-semibold px-4 py-3">🧈 العسل الكريمي</th>
+              </tr>
+            </thead>
+            <tbody class="text-stone-600 divide-y divide-amber-50">
+              <tr>
+                <td class="px-4 py-3 font-semibold text-stone-800">المكونات</td>
+                <td class="px-4 py-3">عسل طبيعي فقط</td>
+                <td class="px-4 py-3">عسل طبيعي فقط</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-stone-800">القوام</td>
+                <td class="px-4 py-3">سائل لزج يسيل</td>
+                <td class="px-4 py-3">ناعم متماسك لا يسيل</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-stone-800">اللون</td>
+                <td class="px-4 py-3">ذهبي إلى عنبري شفاف</td>
+                <td class="px-4 py-3">فاتح، أبيض إلى عاجي</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-stone-800">القيمة الغذائية</td>
+                <td class="px-4 py-3">كاملة</td>
+                <td class="px-4 py-3">كاملة — لا فرق</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-stone-800">الأنسب لـ</td>
+                <td class="px-4 py-3">المشروبات والطبخ والتحلية</td>
+                <td class="px-4 py-3">الدهن على الخبز والتوست، والأطفال</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- مميزات -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">لماذا يحبه الكثيرون؟</h3>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">🍞</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">سهل الدهن</div>
+              <div class="text-stone-500 text-sm leading-relaxed">يُدهن على الخبز والتوست بسلاسة دون أن يقطر أو يتسرب.</div>
+            </div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">👧</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">محبوب لدى الأطفال</div>
+              <div class="text-stone-500 text-sm leading-relaxed">قوامه يشبه الشوكولاتة القابلة للدهن، فيقبل عليه الأطفال بسهولة.</div>
+            </div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">🌿</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">نفس الفوائد</div>
+              <div class="text-stone-500 text-sm leading-relaxed">غير معالج حرارياً، فيحتفظ بجميع إنزيماته وخصائصه الغذائية والعلاجية.</div>
+            </div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">✨</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">بلا فوضى</div>
+              <div class="text-stone-500 text-sm leading-relaxed">لا يلتصق بحافة المرطبان ولا يسيل على اليدين — مثالي لحقيبة المدرسة والسفر.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- خرافات وحقائق -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">خرافات شائعة… والحقيقة</h3>
+        <div class="space-y-3">
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ خرافة:</span>
+              <span class="text-stone-700">العسل الكريمي مخلوط بالقشطة أو الزبدة أو الحليب.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ الحقيقة:</span>
+              <span class="text-stone-600">كلمة "كريمي" تصف القوام فقط. المكوّن الوحيد هو العسل الطبيعي.</span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ خرافة:</span>
+              <span class="text-stone-700">اللون الأبيض يعني أن العسل مضاف إليه سكر.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ الحقيقة:</span>
+              <span class="text-stone-600">اللون الفاتح سببه البلورات الدقيقة التي تعكس الضوء، وهي من
+              سكريات العسل نفسه — لا شيء مضاف.</span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ خرافة:</span>
+              <span class="text-stone-700">العسل الكريمي أقل فائدة من العسل السائل.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ الحقيقة:</span>
+              <span class="text-stone-600">الخفق عملية ميكانيكية بحتة لا تغيّر تركيب العسل، فقيمته
+              الغذائية هي نفسها تماماً.</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- طرق التناول والحفظ -->
+      <section>
+        <h3 class="text-xl font-bold mb-4 text-stone-900">كيف تتناوله وتحفظه؟</h3>
+        <div class="grid sm:grid-cols-2 gap-3 mb-6">
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🍞 ادهنه على <strong>الخبز أو التوست أو البسكويت</strong> على الفطور.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🍎 جرّبه مع <strong>شرائح التفاح أو الموز</strong> كوجبة خفيفة للأطفال.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🫙 احفظه في <strong>مرطبان محكم الإغلاق</strong> في حرارة الغرفة، بعيداً عن الشمس.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🥄 استخدم دائماً <strong>ملعقة جافة ونظيفة</strong>.
+          </div>
+        </div>
+
+        <div class="bg-red-50 border border-red-100 rounded-2xl p-5">
+          <div class="font-bold text-sm text-red-800 mb-2">🚫 لا تسخّنه</div>
+          <p class="text-sm text-stone-700 leading-relaxed">
+            تسخين العسل الكريمي يذيب بلوراته الدقيقة فيعود سائلاً، وإذا تبلور بعدها من جديد فسيتبلور
+            ببلورات خشنة ويفقد قوامه الناعم. في أيام الصيف الحارة قد يلين قوامه قليلاً — هذا طبيعي،
+            ويكفي أن تحفظه في مكان أبرد من البيت.
+          </p>
+        </div>
+
+        <p class="text-stone-600 leading-loose mt-6">
+          <strong>الخلاصة:</strong> العسل الكريمي هو العسل نفسه بكل فوائده، في قوام أسهل وألذ للدهن.
+          جرّب <a href="products.html" class="text-amber-700 font-semibold hover:text-amber-900">العسل الكريمي من مناحلنا</a>
+          — خفقناه من عسل تبلور طبيعياً، دون أي تسخين أو إضافات.
+        </p>
+      </section>
+
+    </div>
+  </article>
+
+  <!-- ════════════════════════════ دعوة للعمل ════════════════════════ -->
+  <section class="bg-amber-800 text-white py-16 px-5 text-center">
+    <div class="max-w-2xl mx-auto">
+      <div class="text-4xl mb-5 select-none">🍯</div>
+      <h2 class="text-2xl font-bold mb-4">جرّب عسلاً طبيعياً حقيقياً</h2>
+      <p class="text-amber-200 text-sm mb-8">
+        عسل خام أحادي المصدر، غير مسخَّن وغير مخلوط، ومفحوص مخبرياً — من مناحلنا إلى مائدتك.
+      </p>
+      <a href="products.html"
+         class="inline-block bg-white text-amber-800 font-bold px-8 py-3.5
+                rounded-full hover:bg-amber-100 transition text-sm shadow-lg">
+        ← تصفّح محاصيلنا
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ الفوتر ════════════════════════════ -->
+  <footer class="bg-stone-950 text-stone-400 pt-12 pb-8 px-5">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-10 mb-10">
+        <div>
+          <div class="mb-4">
+            <img src="assets/images/logo-white.jpeg" alt="منحل الخطيب"
+                 class="h-12 w-auto object-contain rounded" />
+          </div>
+          <p class="text-xs leading-relaxed text-stone-500">
+            عسل فاخر أحادي المصدر من مرتفعات الأردن.
+            خام، طبيعي، وصادق منذ عام 2015.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white text-sm mb-4">روابط سريعة</h4>
+          <div class="space-y-2 text-xs">
+            <a href="index.html"    class="block hover:text-amber-400 transition">الرئيسية</a>
+            <a href="about.html"   class="block hover:text-amber-400 transition">من نحن</a>
+            <a href="products.html" class="block hover:text-amber-400 transition">محاصيلنا</a>
+            <a href="articles.html" class="block hover:text-amber-400 transition">ثقافة العسل</a>
+            <a href="cart.html"    class="block hover:text-amber-400 transition">السلة والطلب</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white text-sm mb-4">تواصل معنا</h4>
+          <div class="space-y-2 text-xs text-stone-500">
+            <div>📱 واتساب: +962 79 657 8472</div>
+            <div>📧 info@apiarycare.com</div>
+            <div>📍 عمّان، الأردن</div>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-stone-800 pt-6 text-xs text-center text-stone-600">
+        © 2026 منحل الخطيب · Alkhateeb Apiary · جميع الحقوق محفوظة
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/visits.js"></script>
+</body>
+</html>

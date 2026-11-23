@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Honey Guide — Alkhateeb Apiary</title>
+  <meta name="description"
+        content="Educational articles from Alkhateeb Apiary about natural honey: why and how honey crystallizes, and how to store and handle it." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="bg-amber-50 text-stone-900">
+
+  <!-- ═══════════════════════════ NAVIGATION ═══════════════════════════ -->
+  <nav class="bg-amber-900 text-white sticky top-0 z-50 shadow-lg">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center hover:opacity-90 transition">
+        <img src="../assets/images/logo-white.jpeg" alt="Alkhateeb Apiary"
+             class="h-11 w-auto object-contain rounded" />
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="index.html"    class="hover:text-amber-300 transition">Home</a>
+        <a href="about.html"   class="hover:text-amber-300 transition">About Us</a>
+        <a href="products.html" class="hover:text-amber-300 transition">Our Harvests</a>
+        <a href="articles.html" class="text-amber-200 border-b border-amber-400 pb-0.5">Honey Guide</a>
+        <a href="cart.html"
+           class="relative flex items-center gap-2 bg-amber-600 hover:bg-amber-500
+                  transition px-4 py-2 rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" fill="none"
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707
+                 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+          </svg>
+          Cart
+          <span id="cart-badge"
+                class="hidden absolute -top-1.5 -right-1.5 bg-white text-amber-800 text-xs
+                       font-bold rounded-full w-5 h-5 flex items-center justify-center">0</span>
+        </a>
+        <a href="../articles.html"
+           class="text-amber-200 border border-amber-600/60 hover:border-amber-300
+                  px-3 py-1.5 rounded-full text-xs transition arabic">عربي</a>
+      </div>
+      <button onclick="document.getElementById('mob-nav').classList.toggle('hidden')"
+              class="md:hidden p-1 text-white" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+             viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mob-nav"
+         class="hidden md:hidden px-5 pb-4 pt-3 space-y-3 text-sm border-t border-amber-700">
+      <a href="index.html"    class="block hover:text-amber-300 transition">Home</a>
+      <a href="about.html"   class="block hover:text-amber-300 transition">About Us</a>
+      <a href="products.html" class="block hover:text-amber-300 transition">Our Harvests</a>
+      <a href="articles.html" class="block hover:text-amber-300 transition">Honey Guide</a>
+      <a href="cart.html"    class="block hover:text-amber-300 transition">Cart &amp; Order</a>
+      <a href="../articles.html" class="block hover:text-amber-300 transition arabic">🌐 عربي</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ PAGE HERO ════════════════════════════ -->
+  <section class="relative bg-gradient-to-br from-amber-900 via-amber-800 to-amber-700
+                  text-white py-24 px-5 overflow-hidden">
+    <div class="absolute inset-0 hex-bg opacity-100 pointer-events-none"></div>
+    <div class="relative z-10 max-w-3xl mx-auto text-center">
+      <p class="text-amber-300 text-xs font-semibold uppercase tracking-widest mb-4">
+        Learn About Honey
+      </p>
+      <h1 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
+        Honey Guide
+      </h1>
+      <p class="text-amber-200 text-sm max-w-xl mx-auto leading-relaxed">
+        Everything you should know about natural honey — from the hive to your table.
+        Simple, reliable facts to help you understand, choose and store your honey.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TOPICS ═══════════════════════════════ -->
+  <section class="py-16 px-5">
+    <div class="max-w-5xl mx-auto">
+
+      <div class="text-center mb-10">
+        <p class="text-amber-600 text-xs font-semibold uppercase tracking-widest mb-2">
+          Topics
+        </p>
+        <h2 class="text-2xl font-bold">Pick a topic to read</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-5">
+
+        <a href="#crystallization"
+           class="group bg-white border border-amber-100 rounded-2xl p-6 shadow-sm
+                  hover:shadow-md hover:border-amber-300 transition block">
+          <div class="text-3xl mb-3 select-none">❄️</div>
+          <div class="font-bold mb-2 text-stone-900 group-hover:text-amber-800 transition">
+            Honey Crystallization: Why and How?
+          </div>
+          <p class="text-stone-500 text-xs leading-relaxed mb-4">
+            Is crystallized honey fake? Learn the science behind crystallization, what speeds
+            it up, and how to make your honey liquid again without damaging it.
+          </p>
+          <span class="text-xs font-semibold text-amber-700">Read the article →</span>
+        </a>
+
+        <a href="#creamed-honey"
+           class="group bg-white border border-amber-100 rounded-2xl p-6 shadow-sm
+                  hover:shadow-md hover:border-amber-300 transition block">
+          <div class="text-3xl mb-3 select-none">🧈</div>
+          <div class="font-bold mb-2 text-stone-900 group-hover:text-amber-800 transition">
+            Creamed Honey: Natural Honey with a Butter-Like Texture
+          </div>
+          <p class="text-stone-500 text-xs leading-relaxed mb-4">
+            Does creamed honey contain cream or butter? Learn how it's made, how it differs from
+            liquid honey, and the best ways to enjoy and store it.
+          </p>
+          <span class="text-xs font-semibold text-amber-700">Read the article →</span>
+        </a>
+
+        <div class="bg-amber-50 border border-dashed border-amber-200 rounded-2xl p-6
+                    flex flex-col items-center justify-center text-center">
+          <div class="text-3xl mb-3 select-none opacity-60">🐝</div>
+          <div class="font-semibold text-sm text-stone-500 mb-1">More topics coming soon</div>
+          <p class="text-stone-400 text-xs leading-relaxed">
+            We keep adding new articles — stay tuned.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider py-2">⬡ ⬡ ⬡</div>
+
+  <!-- ═══════════════════════════ ARTICLE: CRYSTALLIZATION ═════════════ -->
+  <article id="crystallization" class="py-16 px-5 scroll-mt-20">
+    <div class="max-w-3xl mx-auto">
+
+      <!-- Article header -->
+      <header class="mb-10">
+        <div class="flex flex-wrap items-center gap-2 mb-4">
+          <span class="bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1 rounded-full">
+            Honey Properties
+          </span>
+          <span class="text-stone-400 text-xs">⏱ 5 min read</span>
+        </div>
+        <h2 class="text-3xl font-extrabold leading-snug mb-4 text-amber-900">
+          Honey Crystallization: Why It Happens, and Is It a Sign of Fake Honey?
+        </h2>
+        <p class="text-stone-600 leading-loose">
+          You open a jar of honey a few weeks after buying it and find that the clear golden liquid
+          has turned into a pale, grainy mass. The first thought for many people:
+          <strong>"this honey is mixed with sugar"</strong>. In fact, the opposite is closer to the
+          truth — crystallization is a completely natural process that happens to most real honey,
+          and it takes nothing away from its taste or nutritional value.
+        </p>
+      </header>
+
+      <!-- What is crystallization -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">What is honey crystallization?</h3>
+        <p class="text-stone-600 leading-loose mb-4">
+          Honey is a <strong>natural, viscous, sweet food</strong> that bees make from flower nectar
+          or from the sugary secretions of plants. These sugars are mainly
+          <strong>glucose and fructose</strong>.
+        </p>
+        <p class="text-stone-600 leading-loose mb-6">
+          The two main sugars in honey are <strong>fructose</strong> (fruit sugar) and
+          <strong>glucose</strong>. Fructose dissolves easily and stays liquid, while glucose is less
+          soluble, so over time it separates out of the solution as tiny crystals. These crystals
+          gather and spread through the whole jar, gradually turning the honey solid or grainy.
+        </p>
+
+        <!-- Stages -->
+        <div class="grid sm:grid-cols-3 gap-3 text-center">
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="w-10 h-10 mx-auto mb-3 rounded-full bg-amber-400/80"></div>
+            <div class="text-xs font-semibold text-amber-700 mb-1">Stage 1</div>
+            <div class="font-semibold text-sm mb-1">Liquid honey</div>
+            <div class="text-stone-500 text-xs leading-relaxed">Glucose and fructose dissolved together in a saturated solution</div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="w-10 h-10 mx-auto mb-3 rounded-full bg-amber-300/80
+                        bg-[radial-gradient(circle,_#fff_1.5px,_transparent_2px)] bg-[length:8px_8px]"></div>
+            <div class="text-xs font-semibold text-amber-700 mb-1">Stage 2</div>
+            <div class="font-semibold text-sm mb-1">Crystals begin</div>
+            <div class="text-stone-500 text-xs leading-relaxed">Glucose starts separating around tiny "seeds" such as pollen grains</div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="w-10 h-10 mx-auto mb-3 rounded-full bg-amber-100 border border-amber-200
+                        bg-[radial-gradient(circle,_#d97706_1px,_transparent_1.5px)] bg-[length:5px_5px]"></div>
+            <div class="text-xs font-semibold text-amber-700 mb-1">Stage 3</div>
+            <div class="font-semibold text-sm mb-1">Crystallized honey</div>
+            <div class="text-stone-500 text-xs leading-relaxed">Crystals spread through the honey, making it lighter in colour and firm</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Factors -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">What decides how fast honey crystallizes?</h3>
+        <p class="text-stone-600 leading-loose mb-6">
+          Some honey crystallizes within days, while some stays liquid for months or even years.
+          It comes down to a few factors:
+        </p>
+
+        <div class="space-y-3">
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">🌸</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">Nectar source (glucose-to-fructose ratio)</div>
+              <div class="text-stone-500 text-sm leading-relaxed">
+                The most important factor. Every plant gives nectar with a different sugar make-up;
+                the more glucose, the faster the honey crystallizes, and the more fructose, the
+                longer it stays liquid.
+              </div>
+            </div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">🌡️</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">Storage temperature</div>
+              <div class="text-stone-500 text-sm leading-relaxed">
+                Honey crystallizes fastest between <strong>10 and 15 °C</strong>, and more slowly at
+                warmer temperatures (see the scale below).
+              </div>
+            </div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">🔬</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">Pollen and wax particles</div>
+              <div class="text-stone-500 text-sm leading-relaxed">
+                These tiny particles act as "seeds" that crystals form around. That is why
+                <strong>raw honey that hasn't been industrially filtered</strong> crystallizes faster
+                than heated, heavily filtered supermarket honey — a good sign, not a bad one.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Temperature scale -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">Temperature and crystallization speed</h3>
+        <div class="bg-white border border-amber-100 rounded-2xl p-5">
+          <div class="grid grid-cols-5 gap-1 text-center">
+            <div>
+              <div class="h-3 rounded-full bg-sky-300 mb-2"></div>
+              <div class="text-xs font-bold text-stone-800">Below 0°</div>
+              <div class="text-[11px] text-stone-500 leading-snug mt-1">Freezing all but stops it</div>
+            </div>
+            <div>
+              <div class="h-3 rounded-full bg-sky-200 mb-2"></div>
+              <div class="text-xs font-bold text-stone-800">0–10°</div>
+              <div class="text-[11px] text-stone-500 leading-snug mt-1">Slow</div>
+            </div>
+            <div>
+              <div class="h-3 rounded-full bg-amber-600 mb-2"></div>
+              <div class="text-xs font-bold text-amber-800">10–15°</div>
+              <div class="text-[11px] text-amber-800 font-semibold leading-snug mt-1">Fastest</div>
+            </div>
+            <div>
+              <div class="h-3 rounded-full bg-amber-300 mb-2"></div>
+              <div class="text-xs font-bold text-stone-800">15–25°</div>
+              <div class="text-[11px] text-stone-500 leading-snug mt-1">Moderate</div>
+            </div>
+            <div>
+              <div class="h-3 rounded-full bg-amber-100 mb-2"></div>
+              <div class="text-xs font-bold text-stone-800">25–40°</div>
+              <div class="text-[11px] text-stone-500 leading-snug mt-1">Very slow</div>
+            </div>
+          </div>
+          <p class="text-xs text-stone-500 leading-relaxed mt-5 pt-4 border-t border-stone-100">
+            ⚠️ Heating honey above <strong>40 °C</strong> prevents crystallization, but it also
+            destroys its enzymes and raises HMF — the marker that reveals heated or old honey.
+          </p>
+        </div>
+      </section>
+
+      <!-- Our varieties -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">How do our honeys crystallize?</h3>
+        <p class="text-stone-600 leading-loose mb-6">
+          Because our honey is single-source, each variety crystallizes differently, reflecting the
+          plant it came from:
+        </p>
+        <div class="grid sm:grid-cols-3 gap-3">
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="text-xs font-semibold text-amber-700 mb-2">❄️ Crystallizes fast</div>
+            <ul class="text-sm text-stone-600 space-y-1">
+              <li>Mountain Wild Flora</li>
+            </ul>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="text-xs font-semibold text-amber-700 mb-2">🌤️ Medium</div>
+            <ul class="text-sm text-stone-600 space-y-1">
+              <li>Centaurea calcitrapa Honey</li>
+              <li>Globe Thistle Honey <span class="text-stone-400 text-xs">(slow to medium)</span></li>
+            </ul>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5">
+            <div class="text-xs font-semibold text-amber-700 mb-2">☀️ Crystallizes slowly</div>
+            <ul class="text-sm text-stone-600 space-y-1">
+              <li>Eucalyptus Honey</li>
+              <li>Eucalyptus &amp; Sidr Honey</li>
+              <li>Ballota undulata &amp; Centaurea calcitrapa Honey</li>
+            </ul>
+          </div>
+        </div>
+        <p class="text-stone-500 text-sm leading-relaxed mt-4">
+          Our <a href="products.html" class="text-amber-700 font-semibold hover:text-amber-900">Creamed Honey</a>
+          is honey that crystallized naturally and was then whipped until smooth and spreadable — here,
+          crystallization is the whole point.
+        </p>
+      </section>
+
+      <!-- Myths -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">Common myths… and the facts</h3>
+        <div class="space-y-3">
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ Myth:</span>
+              <span class="text-stone-700">Crystallized honey has sugar added.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ Fact:</span>
+              <span class="text-stone-600">Crystallization is a natural property of real honey. It
+              neither proves nor rules out adulteration — only a
+              <a href="about.html#lab-report" class="text-amber-700 font-semibold hover:text-amber-900">lab test</a>
+              can do that.</span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ Myth:</span>
+              <span class="text-stone-700">Real honey never crystallizes.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ Fact:</span>
+              <span class="text-stone-600">Most natural honey crystallizes sooner or later. Some kinds,
+              like Sidr and Eucalyptus, are naturally slow to crystallize, and industrially heated
+              honey is also slow to crystallize.</span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ Myth:</span>
+              <span class="text-stone-700">Crystallized honey has gone bad or expired.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ Fact:</span>
+              <span class="text-stone-600">Crystallized honey keeps all of its nutritional value and
+              flavour, and many people prefer it because it spreads easily and doesn't drip.</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Decrystallizing -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">How to make crystallized honey liquid again</h3>
+        <p class="text-stone-600 leading-loose mb-6">
+          If you prefer your honey runny, the crystals dissolve easily — as long as you are patient
+          and don't overheat it:
+        </p>
+
+        <ol class="space-y-3 mb-6">
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">1</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              Place the closed glass jar in a bowl of <strong>warm water no hotter than 40 °C</strong>
+              (warm to the touch, not hot).
+            </span>
+          </li>
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">2</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              Stir now and then with a dry spoon, and replace the water as it cools.
+            </span>
+          </li>
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">3</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              Only warm the amount you will use soon — repeated heating and cooling affects quality.
+            </span>
+          </li>
+        </ol>
+
+        <div class="bg-red-50 border border-red-100 rounded-2xl p-5">
+          <div class="font-bold text-sm text-red-800 mb-2">🚫 Never</div>
+          <ul class="text-sm text-stone-700 space-y-1.5 leading-relaxed">
+            <li>• Heat honey in the <strong>microwave</strong>.</li>
+            <li>• Put it directly on the stove or in boiling water.</li>
+          </ul>
+          <p class="text-xs text-stone-500 leading-relaxed mt-3">
+            High heat destroys natural enzymes and raises HMF. That is why we never heat our honey —
+            our HMF result in the Royal Scientific Society test was just <strong>4.20 mg/kg</strong>,
+            against an allowed limit of 40.
+          </p>
+        </div>
+      </section>
+
+      <!-- Storage tips -->
+      <section>
+        <h3 class="text-xl font-bold mb-4 text-stone-900">Tips for storing honey</h3>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🫙 Keep it in a <strong>tightly sealed jar</strong> — honey absorbs moisture from the air.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🏠 Store it at <strong>room temperature</strong>, away from sunlight and heat sources.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🥄 Always use a <strong>clean, dry spoon</strong> — water can make honey ferment.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            ❄️ <strong>No need for the fridge</strong> — cold makes honey thicker and pushes it toward
+            the fast-crystallization range.
+          </div>
+        </div>
+        <p class="text-stone-600 leading-loose mt-6">
+          <strong>The bottom line:</strong> if your honey crystallizes, relax — it is natural honey
+          behaving exactly as it should. Enjoy it set on bread, or gently bring it back to liquid in a
+          warm water bath.
+        </p>
+      </section>
+
+    </div>
+  </article>
+
+  <div class="section-divider py-2">⬡ ⬡ ⬡</div>
+
+  <!-- ═══════════════════════════ ARTICLE: CREAMED HONEY ═══════════════ -->
+  <article id="creamed-honey" class="py-16 px-5 scroll-mt-20">
+    <div class="max-w-3xl mx-auto">
+
+      <!-- Article header -->
+      <header class="mb-10">
+        <div class="flex flex-wrap items-center gap-2 mb-4">
+          <span class="bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1 rounded-full">
+            Types of Honey
+          </span>
+          <span class="text-stone-400 text-xs">⏱ 4 min read</span>
+        </div>
+        <h2 class="text-3xl font-extrabold leading-snug mb-4 text-amber-900">
+          Creamed Honey: Natural Honey with a Butter-Like Texture
+        </h2>
+        <p class="text-stone-600 leading-loose">
+          Many people hear the name <strong>"creamed honey"</strong> and assume it's honey mixed with
+          cream, butter or milk. The truth is much simpler: creamed honey is
+          <strong>100% natural honey and nothing else</strong> — the same honey you know, but with a
+          smooth, butter-like texture that spreads on bread without running or dripping.
+        </p>
+      </header>
+
+      <!-- How it's made -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">How is creamed honey made?</h3>
+        <p class="text-stone-600 leading-loose mb-6">
+          As we explained in the
+          <a href="#crystallization" class="text-amber-700 font-semibold hover:text-amber-900">crystallization article</a>,
+          natural honey crystallizes over time and becomes solid or grainy. Creamed honey makes use of
+          this natural process instead of fighting it:
+        </p>
+
+        <ol class="space-y-3">
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">1</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              <strong class="text-stone-800">Naturally crystallized honey:</strong> we start with raw
+              honey that has crystallized on its own and turned hard, with large, coarse crystals.
+            </span>
+          </li>
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">2</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              <strong class="text-stone-800">Whipping:</strong> the crystallized honey is whipped in a
+              mixer, breaking the large crystals into ones so fine the tongue can't feel them.
+            </span>
+          </li>
+          <li class="bg-white border border-amber-100 rounded-2xl p-4 flex gap-4 items-start">
+            <span class="w-7 h-7 rounded-full bg-amber-600 text-white text-sm font-bold
+                         flex items-center justify-center shrink-0">3</span>
+            <span class="text-sm text-stone-600 leading-relaxed">
+              <strong class="text-stone-800">The result:</strong> honey with a smooth, creamy texture
+              and a light colour that spreads like butter or chocolate spread —
+              <strong>with no heating and no additives</strong>.
+            </span>
+          </li>
+        </ol>
+
+        <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 mt-6 text-sm text-stone-700 leading-relaxed">
+          💡 <strong>Why is it lighter in colour?</strong> Countless tiny crystals reflect light instead
+          of letting it pass through, so the honey looks white or ivory instead of clear gold — just as
+          snow looks white even though it's water.
+        </div>
+      </section>
+
+      <!-- Comparison -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">Creamed honey vs. liquid honey</h3>
+        <div class="bg-white border border-amber-100 rounded-2xl overflow-hidden">
+          <table class="w-full text-sm">
+            <thead class="bg-amber-50 text-amber-900">
+              <tr>
+                <th class="text-start font-semibold px-4 py-3"></th>
+                <th class="text-start font-semibold px-4 py-3">🍯 Liquid honey</th>
+                <th class="text-start font-semibold px-4 py-3">🧈 Creamed honey</th>
+              </tr>
+            </thead>
+            <tbody class="text-stone-600 divide-y divide-amber-50">
+              <tr>
+                <td class="px-4 py-3 font-semibold text-stone-800">Ingredients</td>
+                <td class="px-4 py-3">Natural honey only</td>
+                <td class="px-4 py-3">Natural honey only</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-stone-800">Texture</td>
+                <td class="px-4 py-3">Viscous, runny</td>
+                <td class="px-4 py-3">Smooth, firm, doesn't run</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-stone-800">Colour</td>
+                <td class="px-4 py-3">Clear gold to amber</td>
+                <td class="px-4 py-3">Light, white to ivory</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-stone-800">Nutritional value</td>
+                <td class="px-4 py-3">Full</td>
+                <td class="px-4 py-3">Full — no difference</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-stone-800">Best for</td>
+                <td class="px-4 py-3">Drinks, cooking, sweetening</td>
+                <td class="px-4 py-3">Spreading on bread and toast, kids</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Advantages -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">Why do so many people love it?</h3>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">🍞</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">Easy to spread</div>
+              <div class="text-stone-500 text-sm leading-relaxed">Spreads smoothly on bread and toast without dripping or soaking through.</div>
+            </div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">👧</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">Kids love it</div>
+              <div class="text-stone-500 text-sm leading-relaxed">Its texture is like chocolate spread, so children take to it easily.</div>
+            </div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">🌿</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">Same benefits</div>
+              <div class="text-stone-500 text-sm leading-relaxed">Never heat-treated, so it keeps all of its enzymes and nutritional and therapeutic properties.</div>
+            </div>
+          </div>
+          <div class="bg-white border border-amber-100 rounded-2xl p-5 flex gap-4">
+            <div class="text-2xl select-none shrink-0">✨</div>
+            <div>
+              <div class="font-semibold text-sm mb-1">No mess</div>
+              <div class="text-stone-500 text-sm leading-relaxed">Doesn't stick to the jar rim or run onto your hands — ideal for school bags and travel.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Myths -->
+      <section class="mb-12">
+        <h3 class="text-xl font-bold mb-4 text-stone-900">Common myths… and the facts</h3>
+        <div class="space-y-3">
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ Myth:</span>
+              <span class="text-stone-700">Creamed honey is mixed with cream, butter or milk.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ Fact:</span>
+              <span class="text-stone-600">"Creamed" describes the texture only. The one and only
+              ingredient is natural honey.</span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ Myth:</span>
+              <span class="text-stone-700">The white colour means sugar was added.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ Fact:</span>
+              <span class="text-stone-600">The light colour comes from fine crystals that reflect light,
+              and they are made of the honey's own sugars — nothing is added.</span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-amber-100">
+            <div class="bg-red-50 px-5 py-3 text-sm">
+              <span class="font-bold text-red-700">✗ Myth:</span>
+              <span class="text-stone-700">Creamed honey is less beneficial than liquid honey.</span>
+            </div>
+            <div class="bg-white px-5 py-3 text-sm leading-relaxed">
+              <span class="font-bold text-green-700">✓ Fact:</span>
+              <span class="text-stone-600">Whipping is a purely mechanical process that doesn't change
+              the honey's composition, so its nutritional value is exactly the same.</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Serving and storage -->
+      <section>
+        <h3 class="text-xl font-bold mb-4 text-stone-900">How to enjoy and store it</h3>
+        <div class="grid sm:grid-cols-2 gap-3 mb-6">
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🍞 Spread it on <strong>bread, toast or crackers</strong> at breakfast.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🍎 Try it with <strong>apple or banana slices</strong> as a snack for kids.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🫙 Keep it in a <strong>tightly sealed jar</strong> at room temperature, away from sunlight.
+          </div>
+          <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-5 text-sm text-stone-700 leading-relaxed">
+            🥄 Always use a <strong>clean, dry spoon</strong>.
+          </div>
+        </div>
+
+        <div class="bg-red-50 border border-red-100 rounded-2xl p-5">
+          <div class="font-bold text-sm text-red-800 mb-2">🚫 Don't heat it</div>
+          <p class="text-sm text-stone-700 leading-relaxed">
+            Heating creamed honey melts its fine crystals and turns it liquid again; if it then
+            recrystallizes, it forms coarse crystals and loses its smooth texture. On hot summer days it
+            may soften a little — that's normal; just keep it in a cooler spot in your home.
+          </p>
+        </div>
+
+        <p class="text-stone-600 leading-loose mt-6">
+          <strong>The bottom line:</strong> creamed honey is the same honey with all its benefits, in a
+          texture that's easier and tastier to spread. Try
+          <a href="products.html" class="text-amber-700 font-semibold hover:text-amber-900">our Creamed Honey</a>
+          — whipped from naturally crystallized honey, with no heating and no additives.
+        </p>
+      </section>
+
+    </div>
+  </article>
+
+  <!-- ═══════════════════════════ CTA ══════════════════════════════════ -->
+  <section class="bg-amber-800 text-white py-16 px-5 text-center">
+    <div class="max-w-2xl mx-auto">
+      <div class="text-4xl mb-5 select-none">🍯</div>
+      <h2 class="text-2xl font-bold mb-4">Taste Real, Natural Honey</h2>
+      <p class="text-amber-200 text-sm mb-8">
+        Raw, single-source honey — never heated, never blended, and lab-tested — from our apiaries
+        to your table.
+      </p>
+      <a href="products.html"
+         class="inline-block bg-white text-amber-800 font-bold px-8 py-3.5
+                rounded-full hover:bg-amber-100 transition text-sm shadow-lg">
+        Browse Our Harvests →
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="bg-stone-950 text-stone-400 pt-12 pb-8 px-5">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-10 mb-10">
+        <div>
+          <div class="mb-4">
+            <img src="../assets/images/logo-white.jpeg" alt="Alkhateeb Apiary"
+                 class="h-12 w-auto object-contain rounded" />
+          </div>
+          <p class="text-xs leading-relaxed text-stone-500">
+            Premium single-source honey from Jordan's mountain highlands.
+            Raw, natural, and honest since 2015.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white text-sm mb-4">Quick Links</h4>
+          <div class="space-y-2 text-xs">
+            <a href="index.html"    class="block hover:text-amber-400 transition">Home</a>
+            <a href="about.html"   class="block hover:text-amber-400 transition">About Us</a>
+            <a href="products.html" class="block hover:text-amber-400 transition">Our Harvests</a>
+            <a href="articles.html" class="block hover:text-amber-400 transition">Honey Guide</a>
+            <a href="cart.html"    class="block hover:text-amber-400 transition">Cart &amp; Order</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white text-sm mb-4">Get in Touch</h4>
+          <div class="space-y-2 text-xs text-stone-500">
+            <div>📱 WhatsApp: +962 79 657 8472</div>
+            <div>📧 info@apiarycare.com</div>
+            <div>📍 Amman, Jordan</div>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-stone-800 pt-6 text-xs text-center text-stone-600">
+        © 2026 Alkhateeb Apiary · <span class="arabic">منحل الخطيب</span> · All Rights Reserved
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/products-data.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/visits.js"></script>
+</body>
+</html>

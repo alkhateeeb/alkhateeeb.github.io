@@ -174,11 +174,44 @@ const PRODUCTS = [
       { weight: "500g", weightAr: "500 غرام", price: 13 },
       { weight: "1kg",  weightAr: "1 كيلو",   price: 25 },
     ],
-    stockPercent: 15,
-    badge: "Bestseller",
-    badgeAr: "الأكثر مبيعاً",
-    badgeColor: "amber",
+    stockPercent: 0,
+    badge: "Sold Out",
+    badgeAr: "نفذت الكمية",
+    badgeColor: "red",
     images: ["eycalptus_1.jpg", "eycalptus_2.jpg", "eycalptus_3.jpg", "sidr-1.jpg", "sidr-2.jpeg"],
+  },
+  {
+    id: 9,
+    name: "Sidr Honey",
+    nameAr: "عسل السدر",
+    tagline: "Premium · Rare · Therapeutic",
+    taglineAr: "فاخر · نادر · علاجي",
+    description:
+      "One of the most prized honeys in the world, harvested from the blossoms of ancient sidr trees (Ziziphus spina-christi). Rich in texture, with a distinctive aromatic flavour and a smooth, mild sweetness. Traditionally valued for soothing the throat and stomach and for its high antioxidant content. Available in very limited quantities this season.",
+    descriptionAr:
+      "من أثمن أنواع العسل في العالم، يُحصد من أزهار أشجار السدر المعمّرة. قوامه غني، طعمه عطري مميز وحلاوة معتدلة ناعمة. يُعرف تقليدياً بتهدئة الحلق والمعدة وبغناه بمضادات الأكسدة. متوفر بكمية محدودة للغاية هذا الموسم.",
+    source: "Sidr Tree — Ziziphus spina-christi",
+    sourceAr: "شجرة السدر — Ziziphus spina-christi",
+    sourceDesc: "Ancient sidr trees, from our own hives",
+    sourceDescAr: "أشجار السدر المعمّرة، من مناحلنا الخاصة",
+    mainFlower:      "Sidr Blossom (Ziziphus spina-christi)",
+    mainFlowerAr:    "زهرة السدر",
+    mainFlowerEmoji: "🌼",
+    crystallization:   "slow",
+    crystallizationAr: "يتبلور ببطء",
+    sourcePlantEmoji: "🌳",
+    jarGradient:   "from-amber-300 to-amber-50",
+    plantGradient: "from-green-100 to-amber-50",
+    sizes: [
+      { weight: "250g", weightAr: "250 غرام", price: 10 },
+      { weight: "500g", weightAr: "500 غرام", price: 18 },
+      { weight: "1kg",  weightAr: "1 كيلو",   price: 35 },
+    ],
+    stockPercent: 10,
+    badge: "Very Limited Quantity",
+    badgeAr: "كمية محدودة للغاية",
+    badgeColor: "red",
+    images: ["sidr-1.jpg", "sidr-2.jpeg"],
   },
   {
     id: 6,
@@ -215,15 +248,15 @@ const PRODUCTS = [
   },
   {
     id: 7,
-    hidden: true,   // ← temporarily hidden from all pages, remove this line to show again
+    comingSoon: true,   // ← shows "Coming Soon" and disables ordering; remove this line (and set stockPercent) when available
     name: "Creamed Honey",
-    nameAr: "عسل كريمي",
+    nameAr: "العسل الكريمي",
     tagline: "Naturally Crystallized · Smooth Texture · Easy to Spread",
-    taglineAr: "متبلور طبيعياً · قوام كريمي · سهل الاستعمال",
+    taglineAr: "متبلور طبيعياً · قوام كريمي · سهل الدهن",
     description:
-      "Made from the same naturally crystallizing honeys, whipped into a smooth, spreadable cream for easier handling and serving. Currently available in two varieties: Marar Honey, and the Marar & Jaeed blend.",
+      "Creamed honey is exactly the same as liquid honey — crystallized (set) honey is whipped in a mixer to break up its solid state, making it a favourite with liquid-honey lovers and children.\nIt becomes just like butter or Nutella: easy to eat and spread.\n\nKey features of creamed honey:\n• Creamy texture: spreads easily on bread and toast without dripping or running.\n• Benefits preserved: natural honey, never heat-treated, retaining all of its nutritional and therapeutic properties.",
     descriptionAr:
-      "عسل كريمي منتج من نفس الأعسال المتبلورة طبيعياً، تمت معالجته ليصبح بقوام كريمي ناعم يسهّل التعامل معه واستخدامه. متوفر حالياً بنوعين: عسل المرار، وعسل المرار والجعيد.",
+      "العسل الكريمي هو تماماً نفس العسل السائل لكنه تم خفق العسل المتبلور (المتجمد) في الخلاط لكسر حالة الإنجماد ويصبح محبباً لدى محبي العسل السائل والأطفال.\nبحيث يصبح تماماً مثل الزبدة أو النوتيلا سهل التناول والدهن.\n\nأبرز ميزات العسل الكريمي:\n• قوام كريمي: يمكن دهنه بسهولة على الخبز والتوست دون أن يقطر أو يسيل.\n• محافظ على الفوائد: هو عسل طبيعي غير معالج حرارياً ومحتفظ بجميع خصائصه الغذائية والعلاجية.",
     source: "Centaurea calcitrapa & Ballota undulata blends",
     sourceAr: "عسل المرار وعسل المرار والجعيد",
     sourceDesc: "Creamed versions of our Marar and Marar & Jaeed honeys",
@@ -231,8 +264,8 @@ const PRODUCTS = [
     mainFlower:      "Marar / Marar & Jaeed",
     mainFlowerAr:    "المرار / المرار والجعيد",
     mainFlowerEmoji: "🍯",
-    crystallization:   "fast",
-    crystallizationAr: "عسل كريمي متبلور بالكامل",
+    crystallization:   "creamed",
+    crystallizationAr: "مخفوق بالخلاط لقوام كريمي",
     sourcePlantEmoji: "💜",
     jarGradient:   "from-purple-100 to-amber-50",
     plantGradient: "from-amber-100 to-purple-50",
@@ -242,9 +275,9 @@ const PRODUCTS = [
       { weight: "1kg",  weightAr: "1 كيلو",   price: 20 },
     ],
     stockPercent: 70,
-    badge: "New",
-    badgeAr: "جديد",
-    badgeColor: "amber",
+    badge: "Coming Soon",
+    badgeAr: "قريباً",
+    badgeColor: "gold",
     images: ["Centaurea_calcitrapa_1.jpg", "Ballota_1.jpg", "Ballota_2.jpg"],
   },
   {
@@ -286,9 +319,13 @@ const PRODUCTS = [
  * Returns availability metadata based on stockPercent.
  * Thresholds:  >= 70 → green  |  >= 40 → yellow  |  < 40 → red
  */
-function getAvailability(stockPercent) {
+function getAvailability(stockPercent, comingSoon) {
   const pct = Math.min(100, Math.max(0, stockPercent));
-  if (pct <= 0) {
+  if (comingSoon) {
+    return { label: "Coming Soon",        labelAr: "سوف يتم توفيره قريباً",
+             barColor: "bg-amber-300",    textColor: "text-amber-600",
+             dotColor: "bg-amber-400",    percent: 0, pulse: true };
+  } else if (pct <= 0) {
     return { label: "Out of Stock",       labelAr: "نفذ المخزون",
              barColor: "bg-stone-400",    textColor: "text-stone-500",
              dotColor: "bg-stone-400",    percent: 0, pulse: false };
@@ -321,6 +358,8 @@ function getCrystallizationStyle(type) {
               textColor: "text-purple-600", bgColor: "bg-purple-50", borderColor: "border-purple-100" },
     never:  { icon: "💧", label: "Stays Liquid",         labelAr: "لا يتبلور",
               textColor: "text-teal-600",   bgColor: "bg-teal-50",   borderColor: "border-teal-100" },
+    creamed: { icon: "🥄", label: "Whipped to a Creamy Texture", labelAr: "مخفوق بالخلاط لقوام كريمي",
+              textColor: "text-amber-700",  bgColor: "bg-amber-50",  borderColor: "border-amber-200" },
   };
   return map[type] || map.slow;
 }

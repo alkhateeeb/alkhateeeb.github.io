@@ -12,7 +12,7 @@ const VISITS_NS = "alkhateeb-apiary";
 const VISITED_KEY = "alkhateeb_visited";
 const OWNER_KEY = "alkhateeb_owner";
 
-const VISIT_PAGES = ["index", "products", "about", "cart"];
+const VISIT_PAGES = ["index", "products", "about", "articles", "cart"];
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 

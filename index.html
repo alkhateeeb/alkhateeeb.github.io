@@ -41,6 +41,7 @@
                 class="hidden absolute -top-1.5 -left-1.5 bg-white text-amber-800 text-xs
                        font-bold rounded-full w-5 h-5 flex items-center justify-center">0</span>
         </a>
+        <a href="articles.html" class="hover:text-amber-300 transition">ثقافة العسل</a>
         <a href="products.html" class="hover:text-amber-300 transition">محاصيلنا</a>
         <a href="about.html"   class="hover:text-amber-300 transition">من نحن</a>
         <a href="index.html"   class="text-amber-200 border-b border-amber-400 pb-0.5">الرئيسية</a>
@@ -63,6 +64,7 @@
       <a href="index.html"    class="block hover:text-amber-300 transition">الرئيسية</a>
       <a href="about.html"   class="block hover:text-amber-300 transition">من نحن</a>
       <a href="products.html" class="block hover:text-amber-300 transition">محاصيلنا</a>
+      <a href="articles.html" class="block hover:text-amber-300 transition">ثقافة العسل</a>
       <a href="cart.html"    class="block hover:text-amber-300 transition">السلة والطلب</a>
       <a href="en/index.html" class="block hover:text-amber-300 transition">🌐 English</a>
     </div>
@@ -243,6 +245,7 @@
             <a href="index.html"    class="block hover:text-amber-400 transition">الرئيسية</a>
             <a href="about.html"   class="block hover:text-amber-400 transition">من نحن</a>
             <a href="products.html" class="block hover:text-amber-400 transition">محاصيلنا</a>
+            <a href="articles.html" class="block hover:text-amber-400 transition">ثقافة العسل</a>
             <a href="cart.html"    class="block hover:text-amber-400 transition">السلة والطلب</a>
           </div>
         </div>
@@ -287,7 +290,7 @@
 
     PRODUCTS.filter(function (p) { return !p.hidden; }).forEach(function (p) {
       homeSizeState[p.id] = 0;
-      var avail = getAvailability(p.stockPercent);
+      var avail = getAvailability(p.stockPercent, p.comingSoon);
       var pct   = avail.percent.toFixed(0);
       var cryst = getCrystallizationStyle(p.crystallization);
 
@@ -336,12 +339,12 @@
               }).join('')}
             </div>
 
-            <button onclick="addToCart(${p.id}, 1, homeSizeState[${p.id}] || 0)" ${p.stockPercent <= 0 ? "disabled" : ""}
+            <button onclick="addToCart(${p.id}, 1, homeSizeState[${p.id}] || 0)" ${p.comingSoon || p.stockPercent <= 0 ? "disabled" : ""}
                     class="w-full text-xs font-semibold py-2 rounded-full transition
-                           ${p.stockPercent <= 0
+                           ${p.comingSoon || p.stockPercent <= 0
                              ? "bg-stone-200 text-stone-400 cursor-not-allowed"
                              : "bg-amber-600 hover:bg-amber-500 active:scale-95 text-white"}">
-              ${p.stockPercent <= 0 ? "نفذت الكمية" : "+ أضف للسلة"}
+              ${p.comingSoon ? "سوف يتم توفيره قريباً" : p.stockPercent <= 0 ? "نفذت الكمية" : "+ أضف للسلة"}
             </button>
           </div>
         </div>
