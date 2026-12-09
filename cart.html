@@ -120,7 +120,7 @@
             </div>
 
             <p class="text-xs text-stone-400 mt-3 leading-relaxed">
-              سيتم تأكيد رسوم التوصيل من فريقنا بعد إرسال الطلب.
+              رسوم التوصيل داخل عمّان: 2 دينار.
             </p>
           </div>
 
@@ -278,7 +278,7 @@
 
   <!-- ════════════════════════════ السكريبت ════════════════════════════ -->
   <script src="assets/js/products-data.js?v=202612092103"></script>
-  <script src="assets/js/cart.js?v=202612092103"></script>
+  <script src="assets/js/cart.js?v=202612092200"></script>
   <script src="assets/js/visits.js?v=202612092103"></script>
   <script>
 
@@ -303,7 +303,7 @@
         msg += "• " + label + (weight ? " (" + weight + ")" : "") + " × " + item.quantity + " — " + lineTotal + " دينار\n";
       });
       msg += "\n*💰 الإجمالي: " + total.toFixed(0) + " دينار*\n";
-      msg += "_سيتم تأكيد التوصيل من فريقنا._\n";
+      msg += "🚚 رسوم التوصيل داخل عمّان: 2 دينار\n";
       msg += "\n_أُرسل عبر apiarycare.com_";
 
       return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg);

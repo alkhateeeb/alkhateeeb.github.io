@@ -164,7 +164,7 @@ function generateWhatsAppLink(customer) {
     msg += `• ${label} × ${item.quantity} ${item.quantity === 1 ? "jar" : "jars"} — ${lineTotal} JOD\n`;
   });
   msg += `\n*💰 Total: ${total.toFixed(0)} JOD*\n`;
-  msg += `_Delivery to be confirmed by our team._\n`;
+  msg += `🚚 Delivery fee inside Amman: 2 JOD\n`;
   msg += `\n_Sent via apiarycare.com_`;
 
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
