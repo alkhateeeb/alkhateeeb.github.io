@@ -8,7 +8,7 @@
         content="Browse our current honey varieties — Mountain Wild Flora, Centaurea, Eucalyptus, Sidr, Eucalyptus & Sidr Blend, and Globe Thistle. Single-source, raw, from Jordan's highlands." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
-  <link rel="stylesheet" href="../assets/css/style.css?v=202612092125" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=202612092346" />
 </head>
 <body class="bg-amber-50 text-stone-900">
 
@@ -26,7 +26,7 @@
            class="text-amber-200 border-b border-amber-400 pb-0.5">Our Harvests</a>
         <a href="articles.html" class="hover:text-amber-300 transition">Honey Guide</a>
         <a href="cart.html"
-           class="relative flex items-center gap-2 bg-amber-600 hover:bg-amber-500
+           class="relative flex items-center gap-2 btn-honey font-semibold
                   transition px-4 py-2 rounded-full">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" fill="none"
                viewBox="0 0 24 24" stroke="currentColor">
@@ -58,15 +58,15 @@
       <a href="about.html"   class="block hover:text-amber-300 transition">About Us</a>
       <a href="products.html" class="block hover:text-amber-300 transition">Our Harvests</a>
       <a href="articles.html" class="block hover:text-amber-300 transition">Honey Guide</a>
-      <a href="cart.html"    class="block hover:text-amber-300 transition">Cart &amp; Order</a>
+      <a href="cart.html"    class="btn-honey inline-flex items-center font-semibold px-4 py-2 rounded-full transition relative">Cart &amp; Order<span id="cart-badge-mob" class="hidden absolute -top-1.5 -right-1.5 bg-white text-amber-800 text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">0</span></a>
       <a href="../products.html" class="block hover:text-amber-300 transition arabic">🌐 عربي</a>
     </div>
   </nav>
 
   <!-- ═══════════════════════════ PAGE HEADER ══════════════════════════ -->
-  <section class="relative bg-gradient-to-br from-amber-900 via-amber-800 to-amber-700
+  <section class="hero-honey hero-honey--center relative
                   text-white py-16 px-5 overflow-hidden">
-    <div class="absolute inset-0 hex-bg opacity-100 pointer-events-none"></div>
+    <div class="absolute inset-0 hex-bg-gold pointer-events-none"></div>
     <div class="relative z-10 max-w-4xl mx-auto text-center">
       <p class="text-amber-300 text-xs font-semibold uppercase tracking-widest mb-3">
         2026 Harvest Season
@@ -108,14 +108,15 @@
   </section>
 
   <!-- ═══════════════════════════ BOTTOM CTA ═══════════════════════════ -->
-  <section class="bg-amber-800 text-white py-12 px-5 text-center">
-    <div class="max-w-xl mx-auto">
+  <section class="hero-honey hero-honey--center relative text-white py-14 px-5 text-center overflow-hidden">
+    <div class="absolute inset-0 hex-bg-gold pointer-events-none"></div>
+    <div class="relative z-10 max-w-xl mx-auto">
       <p class="text-amber-200 text-sm mb-4">
         Added your selections? Head to the cart to review your order and check out via WhatsApp.
       </p>
       <a href="cart.html"
-         class="inline-flex items-center gap-2 bg-white text-amber-800 font-bold
-                px-8 py-3 rounded-full hover:bg-amber-100 transition text-sm shadow-lg">
+         class="btn-honey inline-flex items-center gap-2 font-bold
+                px-8 py-3 rounded-full transition text-sm">
         <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none"
              viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -167,9 +168,9 @@
   </footer>
 
   <!-- ═══════════════════════════ SCRIPTS ══════════════════════════════ -->
-  <script src="../assets/js/products-data.js?v=202612092125"></script>
-  <script src="../assets/js/cart.js?v=202612092125"></script>
-  <script src="../assets/js/visits.js?v=202612092125"></script>
+  <script src="../assets/js/products-data.js?v=202612092346"></script>
+  <script src="../assets/js/cart.js?v=202612092346"></script>
+  <script src="../assets/js/visits.js?v=202612092346"></script>
   <script>
     var qtyState  = {};
     var sizeState = {};

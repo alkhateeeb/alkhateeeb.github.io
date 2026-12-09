@@ -112,7 +112,7 @@ const PRODUCTS = [
     badge: "Low Stock",
     badgeAr: "مخزون محدود",
     badgeColor: "red",
-    images: ["eycalptus_1.jpg", "eycalptus_2.jpg", "eycalptus_3.jpg", "eycalptus_affect_1.jpg"],
+    images: ["eycalptus_1.jpg", "eycalptus_2.jpg", "eycalptus_3.jpg", "eycalptus_affect_1.jpg", "jars/jar-eucalyptus.jpeg"],
   },
   {
     id: 4,
@@ -145,7 +145,7 @@ const PRODUCTS = [
     badge: "Low Stock",
     badgeAr: "مخزون محدود",
     badgeColor: "red",
-    images: ["Ballota_1.jpg", "Ballota_2.jpg", "Ballota_3.jpg"],
+    images: ["Ballota_1.jpg", "Ballota_2.jpg", "Ballota_3.jpg", "jars/jar-ballota-centaurea.jpeg"],
   },
   {
     id: 5,
@@ -209,7 +209,7 @@ const PRODUCTS = [
     badge: "Very Limited Quantity",
     badgeAr: "كمية محدودة للغاية",
     badgeColor: "red",
-    images: ["sidr-1.jpg", "sidr-2.jpeg"],
+    images: ["sidr-1.jpg", "sidr-2.jpeg", "jars/jar-sidr.jpeg"],
   },
   {
     id: 10,
@@ -242,7 +242,7 @@ const PRODUCTS = [
     badge: "Limited Quantity",
     badgeAr: "كمية محدودة",
     badgeColor: "red",
-    images: ["sidr-1.jpg", "sidr-2.jpeg"],
+    images: ["sidr-1.jpg", "sidr-2.jpeg", "jars/jar-sidr.jpeg"],
   },
   {
     id: 6,
@@ -275,7 +275,7 @@ const PRODUCTS = [
     badge: "New",
     badgeAr: "جديد",
     badgeColor: "amber",
-    images: ["globe-th.jpeg", "globe-th.mp4"],
+    images: ["globe-th.jpeg", "globe-th.mp4", "jars/jar-globe.jpeg"],
   },
   {
     id: 7,

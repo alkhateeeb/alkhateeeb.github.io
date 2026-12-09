@@ -117,8 +117,10 @@ function setItemQuantity(cartKey, qty) {
 function updateCartBadge() {
   const cart = getCart();
   const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
-  const badge = document.getElementById("cart-badge");
-  if (badge) {
+  // The desktop bar and the mobile menu each carry a badge.
+  for (const id of ["cart-badge", "cart-badge-mob"]) {
+    const badge = document.getElementById(id);
+    if (!badge) continue;
     badge.textContent = totalItems;
     badge.classList.toggle("hidden", totalItems === 0);
   }

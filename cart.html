@@ -7,7 +7,7 @@
   <meta name="description" content="راجع طلبك وأرسله عبر واتساب — منحل الخطيب." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
-  <link rel="stylesheet" href="assets/css/style.css?v=202612092125" />
+  <link rel="stylesheet" href="assets/css/style.css?v=202612092346" />
 </head>
 <body class="bg-amber-50 text-stone-900">
 
@@ -23,8 +23,8 @@
            class="text-amber-200 border border-amber-600/60 hover:border-amber-300
                   px-3 py-1.5 rounded-full text-xs transition">English</a>
         <a href="cart.html"
-           class="relative flex items-center gap-2 bg-amber-600 hover:bg-amber-500
-                  transition px-4 py-2 rounded-full text-amber-200 border-b border-amber-400">
+           class="relative flex items-center gap-2 btn-honey font-semibold
+                  transition px-4 py-2 rounded-full ring-2 ring-amber-200/80 ring-offset-2 ring-offset-amber-900">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" fill="none"
                viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -56,14 +56,15 @@
       <a href="about.html"   class="block hover:text-amber-300 transition">من نحن</a>
       <a href="products.html" class="block hover:text-amber-300 transition">محاصيلنا</a>
       <a href="articles.html" class="block hover:text-amber-300 transition">ثقافة العسل</a>
-      <a href="cart.html"    class="block hover:text-amber-300 transition">السلة والطلب</a>
+      <a href="cart.html"    class="btn-honey inline-flex items-center font-semibold px-4 py-2 rounded-full transition relative">السلة والطلب<span id="cart-badge-mob" class="hidden absolute -top-1.5 -left-1.5 bg-white text-amber-800 text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">0</span></a>
       <a href="en/cart.html"  class="block hover:text-amber-300 transition">🌐 English</a>
     </div>
   </nav>
 
   <!-- ════════════════════════════ رأس الصفحة ════════════════════════ -->
-  <section class="bg-gradient-to-l from-amber-900 to-amber-800 text-white py-10 px-5">
-    <div class="max-w-4xl mx-auto">
+  <section class="hero-honey hero-honey--center relative text-white py-12 px-5 overflow-hidden">
+    <div class="absolute inset-0 hex-bg-gold pointer-events-none"></div>
+    <div class="relative z-10 max-w-4xl mx-auto">
       <h1 class="text-3xl font-extrabold">سلتك</h1>
       <p class="text-amber-300 text-sm mt-1">
         راجع طلبك، أدخل بياناتك، وأرسله عبر واتساب.
@@ -83,8 +84,8 @@
           تصفّح أصناف العسل وأضف ما يعجبك.
         </p>
         <a href="products.html"
-           class="inline-block bg-amber-600 hover:bg-amber-500 text-white font-semibold
-                  px-7 py-3 rounded-full transition shadow-md text-sm">
+           class="btn-honey inline-block font-bold
+                  px-7 py-3 rounded-full transition text-sm">
           ← تسوّق محاصيلنا
         </a>
       </div>
@@ -174,8 +175,8 @@
 
               <!-- زر الإرسال عبر واتساب -->
               <button type="submit"
-                      class="btn-whatsapp w-full flex items-center justify-center gap-3
-                             font-bold py-3.5 rounded-xl text-sm shadow-md">
+                      class="btn-honey w-full flex items-center justify-center gap-3
+                             font-bold py-3.5 rounded-xl text-sm transition">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
                      class="w-5 h-5 shrink-0">
                   <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15
@@ -223,7 +224,7 @@
       </p>
       <div class="flex flex-col gap-3">
         <button onclick="confirmClearCart()"
-                class="bg-amber-600 hover:bg-amber-500 text-white font-bold py-3 rounded-xl
+                class="btn-honey font-bold py-3 rounded-xl
                        transition text-sm">
           مسح السلة
         </button>
@@ -276,9 +277,9 @@
   </footer>
 
   <!-- ════════════════════════════ السكريبت ════════════════════════════ -->
-  <script src="assets/js/products-data.js?v=202612092125"></script>
-  <script src="assets/js/cart.js?v=202612092125"></script>
-  <script src="assets/js/visits.js?v=202612092125"></script>
+  <script src="assets/js/products-data.js?v=202612092346"></script>
+  <script src="assets/js/cart.js?v=202612092346"></script>
+  <script src="assets/js/visits.js?v=202612092346"></script>
   <script>
 
     /* ── رسالة واتساب بالعربية ────────────────────────────────────────── */
