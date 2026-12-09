@@ -6,6 +6,14 @@
 const CART_KEY = "alkhateeb_cart";
 // ⚠️ Replace with the real WhatsApp number (Jordan international format, no + sign)
 const WHATSAPP_NUMBER = "962796578472";
+// Delivery fee (JOD) inside Amman — added when the customer ticks "need delivery"
+const DELIVERY_FEE = 2;
+
+/** True when the cart page's "need delivery" checkbox is ticked. */
+function needsDelivery() {
+  const el = document.getElementById("need-delivery");
+  return !!(el && el.checked);
+}
 
 // ─── State ────────────────────────────────────────────────────────────────────
 
@@ -156,15 +164,22 @@ function generateWhatsAppLink(customer) {
   msg += `*👤 Customer Details*\n`;
   msg += `Name: ${customer.name}\n`;
   msg += `Mobile: ${customer.mobile}\n`;
-  msg += `Address: ${customer.address}\n\n`;
+  if (customer.address) msg += `Address: ${customer.address}\n`;
+  msg += `\n`;
   msg += `*📦 Order Items*\n`;
   cart.forEach((item) => {
     const lineTotal = (item.price * item.quantity).toFixed(0);
     const label = `${item.name} (${item.weight || ""})`;
     msg += `• ${label} × ${item.quantity} ${item.quantity === 1 ? "jar" : "jars"} — ${lineTotal} JOD\n`;
   });
-  msg += `\n*💰 Total: ${total.toFixed(0)} JOD*\n`;
-  msg += `🚚 Delivery fee inside Amman: 2 JOD\n`;
+  if (needsDelivery()) {
+    msg += `\nSubtotal: ${total.toFixed(0)} JOD\n`;
+    msg += `🚚 Delivery inside Amman: ${DELIVERY_FEE} JOD\n`;
+    msg += `*💰 Total: ${(total + DELIVERY_FEE).toFixed(0)} JOD*\n`;
+  } else {
+    msg += `\n*💰 Total: ${total.toFixed(0)} JOD*\n`;
+    msg += `🚚 Delivery: not requested\n`;
+  }
   msg += `\n_Sent via apiarycare.com_`;
 
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
